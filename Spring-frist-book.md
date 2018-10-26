@@ -62,30 +62,30 @@ sql -> table 만들기
 2. MemberVO 만들기(table변수 g/s tostring)
 3. MemberDAO 만들기 - interface
 (getTime, insertMemeber)
-4.XMLMapper 작성
+4. XMLMapper 작성
 dao 관련 sql 작성
-5.root-context xml mapper 설정변경
+5. root-context xml mapper 설정변경
 property 추가
 name="mapperLocations,
 value="classpath:mappers/**/*Mapper.xml
-6.DAO 인터페이스 구현
+6. DAO 인터페이스 구현
 SqlSessionTemplate 설정
 ->root-context 에서 설정,
 MemberDAOImpl 작성
 ->MemberDAO implement, namespace 가져오기
-7.스프링에 빈으로 등록
+7. 스프링에 빈으로 등록
 root-context-> base-package 설정 
 MemeberDAOImpl에 스프링의 빈으로 등록
 
 ex>예제 test 할것
 
-8.Mybatis로그 log4jdbc-log4j2
+8. Mybatis로그 log4jdbc-log4j2
 pom.xml 추가 version 1.16,
 root-context 수정 책139p 참조
 log4jdbc.log4j2.properties, logback.xml
 추가
 
-9.Mybatis #{}문법
+9. Mybatis #{}문법
 MemberDAO 등록,조회 처리 추가
 readMember : 조회,
 readWithPW : 처리
