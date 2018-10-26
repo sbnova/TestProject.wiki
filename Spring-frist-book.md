@@ -34,10 +34,11 @@ Controller단의 return 값은 출력하고 싶은 veiw단의 jsp등의 이름�
 
 json 데이터 생성시 /
 pom.xml /
-com.faster.xml.jackson.core -> 2.8.4 추가 ,
+com.faster.xml.jackson.core -> 2.8.4 추가 
+
 WAS없이 컨트롤러 테스트 /
 pom.xml /
-servlet 부분 ,
-artifactId -> javax.servlet-api ,
-version -> 3.1.0  수정 ,
+servlet 부분 /
+(artifactId -> javax.servlet-api ,
+version -> 3.1.0 ) 수정 ,
 scope 삭제
