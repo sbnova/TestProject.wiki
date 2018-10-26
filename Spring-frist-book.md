@@ -79,10 +79,11 @@ MemeberDAOImpl에 스프링의 빈으로 등록
 ex>예제 test 할것
 
 8.Mybatis로그 log4jdbc-log4j2
-pom.xml 추가 1.16
+pom.xml 추가 version 1.16,
 root-context 수정 책139p 참조
 log4jdbc.log4j2.properties, logback.xml
 추가
+
 9.Mybatis #{}문법
 MemberDAO 등록,조회 처리 추가
 readMember : 조회,
